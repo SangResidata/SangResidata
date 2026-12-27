@@ -1,4 +1,4 @@
-# Hi, My name Wisang Residata
+# Hi, My name Wisang Residata.. 
 
 
 ### Data Analyst | Strategic Statistician — turning domain knowledge into data insights
